@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="photos/blog_icon_light.png" type="image/png">
+    <script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Koulen&family=Micro+5&family=News+Cycle:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        #home {
+            position: relative;
+            overflow: hidden;
+        }
+        #home::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image:
+                url('photos/bg/Y2K_Shape_3.png'),
+                url('photos/bg/Y2K_Shape_5.png'),
+                url('photos/bg/Y2K_Shape_19.png'),
+                url('photos/bg/Y2K_Shape_43.png'),
+                url('photos/bg/Y2K_Shape_72.png'),
+                url('photos/bg/Y2K_Shape_109.png');
+            background-repeat: no-repeat;
+            background-size: 250px, 400px, 400px, 300px, 200px, 290px;
+            background-position: 2% 20%, 95% 12%, 5% 130%, 30% -20%, 95% 79%, 70% 110%;
+            opacity: 0.35;
+            pointer-events: none;
+            z-index: 0;
+        }
+        #home > * {
+            position: relative;
+            z-index: 1;
+        }
+
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .fade-in-left {
+            opacity: 0;
+            transform: translateX(-30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .fade-in-right {
+            opacity: 0;
+            transform: translateX(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in-right.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    </style>
+    <style type="text/tailwindcss">
+        @theme {
+            --font-display: 'Koulen', bold;
+            --font-body: 'News Cycle', sans-serif;
+            --font-mono: 'Micro 5', monospace;
+
+            --color-light: #F6F7ED;
+            --color-accent: #1E488F;
+            --color-primary: #74C365;
+            --color-secondary: #00804C;
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+
+    <title>Manila Educational Tour</title>
+</head>
+
+<body id="top" class="h-fit bg-gray-950 text-light overflow-y-auto overflow-x-hidden">
+    <header class="w-full h-18 bg-primary px-5 sticky top-0 z-50">
+        <div class="text-gray-950 flex items-center justify-between size-full">
+            <div class="flex items-center gap-3 font-display text-2xl">
+                <img src="photos/blog_icon_dark.png" alt="Blog Icon" class="h-12 w-12">
+                <p>Metro Manila Education Tour 2026</p>
+            </div>
+            <div class="flex items-center justify-center gap-4">
+                <a href="#top" class="hover:cursor-pointer hover:font-bold transition font-body text-lg">
+                    <p>home</p>
+                </a>
+
+                <a href="#tour" class="hover:cursor-pointer hover:font-bold transition font-body text-lg">
+                    <p>tour</p>
+                </a>
+
+                <a href="#contact" class="hover:cursor-pointer hover:font-bold transition font-body text-lg">
+                    <p>contact</p>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div id="home" class="w-full h-[92vh] px-5 py-10 flex items-center justify-center flex-col gap-10 fade-in">
+        <div class="w-fit bg-primary rounded-full fade-in">
+            <p class="px-4 py-1 font-display text-slate-950 ">APRIL 2026</p>
+        </div>
+        <div class="w-full flex items-center justify-center flex-col gap-3 pb-20 fade-in">
+            <p class="font-mono text-5xl text-light">Beyond the Classroom:</p>
+            <div class="flex items-center justify-center flex-col">
+                <p class="font-display text-8xl text-secondary">A 8-Day Manila</p>
+                <p class="font-display text-8xl text-primary">Education Odyssey</p>
+            </div>
+            <p class="font-body text-white/50">A Blog by Juliana Mikyla M. Escudero</p>
+        </div>
+    </div>
+
+    <div id="tour" class="w-full relative">
+        <div class="w-full h-[275px] bg-primary bg-[url('photos/bg_about_tour.jpg')] bg-cover bg-center bg-blend-multiply">
+            <div class="text-gray-950 flex flex-col gap-3 text-white backdrop-blur-sm backdrop-opacity-50 bg-secondary/50 size-full p-10 pb-15">
+                <p class="text-3xl font-display fade-in">ABOUT THE TOUR</p>
+                <div class="flex items-left justify-center flex-col font-body gap-2 text-lg fade-in">
+                    <p class="">This web blog records the 7-day educational journey, documented by me, a BSIT student, Juliana Mikyla M Escudero.</p>
+                    <p class="">In the long flight from Zamboanga City to Metro Manila, this blog will provide snippets and logs of the memories created in the city, as we explore various companies and destinations and encounter many interesting individuals. In this tour, we further our knowledge and get a taste of the real world, allowing us to gain more insights and experiences that will help us in our future endeavors.</p>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="w-fit h-20 px-20 py-14 rounded-full text-gray-950 border-5 border-gray-300 bg-linear-35 from-primary to-secondary absolute left-1/2 -translate-x-1/2 -translate-y-1/2 top-[280px] flex items-center justify-center fade-in">
+            <div class="w-30 text-gray-950 hover:cursor-pointer hover:border-primary transition-colors duration-300 flex flex-col items-center justify-center fade-in">
+                <p class="text-center text-nowrap font-mono text-5xl">8</p>
+                <div class="w-5 border-b"></div>
+                <p class="font-body text-base py-1">Days</p>
+            </div>
+            <div class="font-mono text-5xl">/</div>
+            <div class="w-30 text-gray-950 hover:cursor-pointer hover:border-primary transition-colors duration-300 flex flex-col items-center justify-center fade-in">
+                <p class="text-center text-nowrap font-mono text-5xl">70+</p>
+                <div class="w-8 border-b"></div>
+                <p class="font-body text-base py-1">Students</p>
+            </div>
+            <div class="font-mono text-5xl">/</div>
+            <div class="w-30 text-gray-950 hover:cursor-pointer hover:border-primary transition-colors duration-300 flex flex-col items-center justify-center fade-in">
+                <p class="text-center text-nowrap font-mono text-5xl">10+</p>
+                <div class="w-8 border-b"></div>
+                <p class="font-body text-base py-1">Destinations</p>
+            </div>
+            <div class="font-mono text-5xl">/</div>
+            <div class="w-30 text-gray-950 hover:cursor-pointer hover:border-primary transition-colors duration-300 flex flex-col items-center justify-center fade-in">
+                <p class="text-center text-nowrap font-mono text-5xl">3</p>
+                <div class="w-5 border-b"></div>
+                <p class="font-body text-base py-1">Cities</p>
+            </div>
+        </div>
+        
+        <div class="bg-gray-300 pt-10">
+            <div class="w-full h-fit px-5 flex items-center justify-center flex-col gap-5 py-10">
+
+                <div id="day-1" class="w-[55%] h-fit px-5 py-10 flex gap-2 flex-col">
+                    <div class="flex flex-col gap-2 fade-in">
+                        <div class="flex justify-between items-center">
+                            <p class="text-gray-950 font-display text-2xl">Day 1</p>
+                            <div class="flex items-center justify-center gap-2">
+                                <p class="text-cyan-700 bg-cyan-200/30 border border-cyan-700 px-4 py-1 text-sm rounded-full text-left">Arrival</p>
+                                <p class="text-indigo-700 bg-indigo-200/30 border border-indigo-700 px-4 py-1 text-sm rounded-full text-left">Explore</p>
+                                <p class="text-purple-700 bg-purple-200/30 border border-purple-700 px-4 py-1 text-sm rounded-full text-left">Historical</p>
+                            </div>
+                        </div>
+                        <div class="w-full h-[2px] rounded-full bg-linear-to-r from-primary to-secondary"></div>
+                    </div>
+                    
+                    <div id="default-carousel" class="relative w-full py-2 fade-in" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-[300px] overflow-hidden rounded-lg md:h-[500px]">
+                            <!-- Item 1 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_1/day1_1.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_1/day1_2.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_1/day1_3.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 4 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_1/day1_4.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 5 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_1/day1_5.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 6 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_1/day1_6.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 7 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_1/day1_7.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 8 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_1/day1_8.png" class="object-cover size-full" alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 5" data-carousel-slide-to="4"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 6" data-carousel-slide-to="5"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 7" data-carousel-slide-to="6"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 8" data-carousel-slide-to="7"></button>
+                        </div>
+                        <!-- Slider controls -->
+                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+                    <div class="fade-in flex flex-col gap-3">
+                        <p class="font-display text-gray-950">Arrival to Manila</p>
+                        <div class="w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+                        <p class="text-gray-950 font-body text-lg">Faced with unfamiliar structures and roads, I was caught offguarded the moment I first stepped into Manila. Our first day here and yet I'm already able to witness so much excitement and joy, as we traveled around the beautiful city of Metro Manila and explored multiple historical sites.</p>
+                        <p class="text-gray-950 font-body text-lg">Guided by a knowledgable tour guide from DJM Tours, we are able to learn a lot regarding the sites we've visited. Setting foot on the site where national hero Dr. José Rizal was executed, wandering in the halls of the oldest stone church in the Philippines, and even exploring an underground dungeon! It is needless to say our first day in Metro Manila was quite enlightening.</p>
+                    </div>
+                </div>
+
+                <div id="day-2" class="w-[55%] h-fit px-5 py-10 flex gap-2 flex-col">
+                    <div class="flex flex-col gap-2 fade-in">
+                        <div class="flex justify-between items-center">
+                            <p class="text-gray-950 font-display text-2xl">Day 2</p>
+                            <div class="flex items-center justify-center gap-2">
+                                <p class="text-cyan-700 bg-cyan-200/30 border border-cyan-700 px-4 py-1 text-sm rounded-full text-left">Educational</p>
+                                <p class="text-indigo-700 bg-indigo-200/30 border border-indigo-700 px-4 py-1 text-sm rounded-full text-left">Industrial</p>
+                                <p class="text-purple-700 bg-purple-200/30 border border-purple-700 px-4 py-1 text-sm rounded-full text-left">Cloud & AI</p>
+                            </div>
+                        </div>
+                        <div class="w-full h-[2px] rounded-full bg-linear-to-r from-primary to-secondary"></div>
+                    </div>
+
+                    <div id="default-carousel" class="relative w-full py-2 fade-in" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-[300px] overflow-hidden rounded-lg md:h-[500px]">
+                            <!-- Item 1 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_11.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_12.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_13.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 4 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_14.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 5 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_15.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 6 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_16.png" class="object-cover size-full" alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 5" data-carousel-slide-to="4"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 6" data-carousel-slide-to="5"></button>
+                        </div>
+                        <!-- Slider controls -->
+                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+                    <div class="fade-in flex flex-col gap-3">
+                        <p class="font-display text-gray-950">Hytec Power Inc.</p>
+                        <div class="w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+                        <p class="text-gray-950 font-body text-lg">Filled with all sorts of simulation and machinery, we took a glimpse of the connection of technology to the growing industry through Hytec Power. Throughout the tour, we're constantly made curious and surprised as we are introduced to their projects and programs.</p>
+                    </div>
+
+                    <div id="default-carousel" class="relative w-full pb-2 pt-6 fade-in" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-[300px] overflow-hidden rounded-lg md:h-[500px]">
+                            <!-- Item 1 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_21.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_22.jpg" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_23.jpg" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 4 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_24.jpg" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 5 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_25.jpg" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 6 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_2/day2_26.jpg" class="object-cover size-full" alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 5" data-carousel-slide-to="4"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 6" data-carousel-slide-to="5"></button>
+
+                        </div>
+                        <!-- Slider controls -->
+                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+
+                    <div class="fade-in flex flex-col gap-3">
+                        <p class="font-display text-gray-950">Opentext Philippines, Inc.</p>
+                        <div class="w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+                        <p class="text-gray-950 font-body text-lg">As students in the same field, concepts like software and data management is already familiar, yet there are things that cannot be learned through lessons on a whiteboard. Opentext showed us the underlying data management operations behind every popular brand what most people dont get to see, and how it contributes to businesses all around.</p>
+                    </div>
+                </div>
+
+                <div id="day-3" class="w-[55%] h-fit px-5 py-10 flex gap-2 flex-col">
+                    <div class="flex flex-col gap-2 fade-in">
+                        <div class="flex justify-between items-center">
+                            <p class="text-gray-950 font-display text-2xl">Day 3</p>
+                            <div class="flex items-center justify-center gap-2">
+                                <p class="text-cyan-700 bg-cyan-200/30 border border-cyan-700 px-4 py-1 text-sm rounded-full text-left">Educational</p>
+                                <p class="text-indigo-700 bg-indigo-200/30 border border-indigo-700 px-4 py-1 text-sm rounded-full text-left">Government</p>
+                                <p class="text-purple-700 bg-purple-200/30 border border-purple-700 px-4 py-1 text-sm rounded-full text-left">Experience</p>
+                            </div>
+                        </div>
+                        <div class="w-full h-[2px] rounded-full bg-linear-to-r from-primary to-secondary"></div>
+                    </div>
+
+                    <div id="default-carousel" class="relative w-full py-2 fade-in" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-[300px] overflow-hidden rounded-lg md:h-[500px]">
+                            <!-- Item 1 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_3/day3_11.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_3/day3_12.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_3/day3_13.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 4 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_3/day3_14.jpeg" class="object-cover size-full" alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
+                        </div>
+                        <!-- Slider controls -->
+                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+
+                    <div class="fade-in flex flex-col gap-3">
+                        <p class="font-display text-gray-950">MMDA Command Center</p>
+                        <div class="w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+                        <p class="text-gray-950 font-body text-lg">Traffic management, flood control, and the like are things that must be carefully planned and coordinated with. MMDA shows us how they manage their operations in multiple cities. With CCTVs covering the roads and even AI technology, they demonstrated how they are able to deal with road violations to ensure a seamless day-to-day operation.</p>
+                    </div>
+
+                    <div id="default-carousel" class="relative w-full pb-2 pt-8 fade-in" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-[300px] overflow-hidden rounded-lg md:h-[500px]">
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_3/day3_22.jpeg" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_3/day3_23.jpg" class="object-cover size-full" alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                        </div>
+                        <!-- Slider controls -->
+                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+
+                    <div class="fade-in flex flex-col gap-3">
+                        <p class="font-display text-gray-950">Teleperformance Philippines, Inc.</p>
+                        <div class="w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+                        <p class="text-gray-950 font-body text-lg">As a large-scale company operating in multiple locations inside and outside the Philippines, Teleperformance handles many end-to-end customer service, AI-driven solutions, analytics, and management. Teleperformance further showed us how they are able to manage their operations and employees on a global level.</p>
+                    </div>
+                </div>
+
+                <div id="day-4" class="w-[55%] h-fit px-5 py-10 flex gap-2 flex-col">
+                    <div class="flex flex-col gap-2 fade-in">
+                        <div class="flex justify-between items-center">
+                            <p class="text-gray-950 font-display text-2xl">Day 4</p>
+                            <div class="flex items-center justify-center gap-2">
+                                <p class="text-cyan-700 bg-cyan-200/30 border border-cyan-700 px-4 py-1 text-sm rounded-full text-left">Educational</p>
+                                <p class="text-indigo-700 bg-indigo-200/30 border border-indigo-700 px-4 py-1 text-sm rounded-full text-left">Animation</p>
+                                <p class="text-purple-700 bg-purple-200/30 border border-purple-700 px-4 py-1 text-sm rounded-full text-left">Operations</p>
+                            </div>
+                        </div>
+                        <div class="w-full h-[2px] rounded-full bg-linear-to-r from-primary to-secondary"></div>
+                    </div>
+
+                    <div id="default-carousel" class="relative w-full py-2 fade-in" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-[300px] overflow-hidden rounded-lg md:h-[500px]">
+                            <!-- Item 1 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_4/day4_11.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_4/day4_12.jpg" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_4/day4_13.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 4 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_4/day4_14.png" class="object-cover size-full" alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>                        </div>
+                        <!-- Slider controls -->
+                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+                    <div class="fade-in flex flex-col gap-3">
+                        <p class="font-display text-gray-950">Top Peg Animation and Creative Studio, Inc.</p>
+                        <div class="w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+                        <p class="text-gray-950 font-body text-lg">Top Peg introduced us to the evolution of animation, with the traditional pen and paper to the digital version we see today, seeing how artists and animators experiment with multiple medias to further capture their art. We are even shown how they are able to create their projects, from sketches to fully-fledged videos, and are also invited to participate in creating something as simple as a 5-second animation.</p>
+                    </div>
+
+                    <div id="default-carousel" class="relative w-full pb-2 pt-8 fade-in" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-[300px] overflow-hidden rounded-lg md:h-[500px]">
+                            <!-- Item 1 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_4/day4_21.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_4/day4_22.jpg" class="object-cover size-full" alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                        </div>
+                            <!-- Slider controls -->
+                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+
+                    <div class="fade-in flex flex-col gap-3">
+                        <p class="font-display text-gray-950">Microsourcing Philippines, Inc.</p>
+                        <div class="w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+                        <p class="text-gray-950 font-body text-lg">Professional to a T, we're greeted with multiple speakers who have come to share their experience as students to the individuals they've become now. Microsourcing not only showed us their personal journeys into the industry, but also how they are able to connect the Philippines to the global market.</p>
+                    </div>
+                </div>
+
+                <div id="day-5" class="w-[55%] h-fit px-5 py-10 flex gap-2 flex-col">
+                    <div class="flex flex-col gap-2 fade-in">
+                        <div class="flex justify-between items-center">
+                            <p class="text-gray-950 font-display text-2xl">Day 5</p>
+                            <div class="flex items-center justify-center gap-2">
+                                <p class="text-cyan-700 bg-cyan-200/30 border border-cyan-700 px-4 py-1 text-sm rounded-full text-left">Entertainment</p>
+                                <p class="text-indigo-700 bg-indigo-200/30 border border-indigo-700 px-4 py-1 text-sm rounded-full text-left">Cultural</p>
+                                <p class="text-purple-700 bg-purple-200/30 border border-purple-700 px-4 py-1 text-sm rounded-full text-left">Thrilling</p>
+                            </div>
+                        </div>
+                        <div class="w-full h-[2px] rounded-full bg-linear-to-r from-primary to-secondary"></div>
+                    </div>
+
+                    <div id="default-carousel" class="relative w-full py-2 fade-in" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-[300px] overflow-hidden rounded-lg md:h-[500px]">
+                            <!-- Item 1 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_5/day5_11.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_5/day5_12.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_5/day5_13.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 4 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_5/day5_14.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 5 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_5/day5_15.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 6 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_5/day5_16.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 7 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_5/day5_17.png" class="object-cover size-full" alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 5" data-carousel-slide-to="4"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 6" data-carousel-slide-to="5"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 7" data-carousel-slide-to="6"></button>
+
+                        </div>
+                        <!-- Slider controls -->
+                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+                    <div class="fade-in flex flex-col gap-3">
+                        <p class="font-display text-gray-950">Holiday at Sky Ranch</p>
+                        <div class="w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+                        <p class="text-gray-950 font-body text-lg">For our 5th day in Metro Manila, we weren't greeted with tall corporate buldings, but rather, the tall mountain of Sky Park in Tagaytay City. We've climbed to the peak, laughing and bonding with many of our friends, knowing that we are able to relax and have fun for that day. We visited souvenir shops, took pictures, and lit candles. Despite it being early in the morning, our energies don't seem to have been depleted.</p>
+                        <p class="text-gray-950 font-body text-lg">Afterwards, we are then brought to Sky Ranch, where we immediately flocked to the Super Vikings ride. All the rides there were thrilling, with many of us screaming at the tops of our lungs and our hearts racing in our chests. There were also many foods to snack on, which none of my friends and I missed out on.</p>
+                        <p class="text-gray-950 font-body text-lg">After all that excitement, my friends and I took the ferris wheel to see the wonderful view in Tagaytay, before eventually heading back to the buses. We were all tired, but were very refreshed by the end of it.</p>
+                    </div>
+                </div>
+
+                <div id="day-6" class="w-[55%] h-fit px-5 py-10 flex gap-2 flex-col">
+                    <div class="flex flex-col gap-2 fade-in">
+                        <div class="flex justify-between items-center">
+                            <p class="text-gray-950 font-display text-2xl">Day 6</p>
+                            <div class="flex items-center justify-center gap-2">
+                                <p class="text-cyan-700 bg-cyan-200/30 border border-cyan-700 px-4 py-1 text-sm rounded-full text-left">Baguio</p>
+                                <p class="text-indigo-700 bg-indigo-200/30 border border-indigo-700 px-4 py-1 text-sm rounded-full text-left">Explore</p>
+                                <p class="text-purple-700 bg-purple-200/30 border border-purple-700 px-4 py-1 text-sm rounded-full text-left">Heritage</p>
+                            </div>
+                            
+                        </div>
+                        <div class="w-full h-[2px] rounded-full bg-linear-to-r from-primary to-secondary"></div>
+                    </div>
+
+                    <div id="default-carousel" class="relative w-full py-2 fade-in" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-[300px] overflow-hidden rounded-lg md:h-[500px]">
+                            <!-- Item 1 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_6/day6_1.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_6/day6_2.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_6/day6_3.jpg" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 4 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_6/day6_4.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 5 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_6/day6_5.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 6 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_6/day6_6.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 7 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_6/day6_7.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 8 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_6/day6_8.jpeg" class="object-cover size-full" alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 5" data-carousel-slide-to="4"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 6" data-carousel-slide-to="5"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 7" data-carousel-slide-to="6"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 8" data-carousel-slide-to="7"></button>
+                        </div>
+                        <!-- Slider controls -->
+                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+                    <div class="fade-in flex flex-col gap-3">
+                        <p class="font-display text-gray-950">Trip to Baguio</p>
+                        <div class="w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+                        <p class="text-gray-950 font-body text-lg">Leaving first thing at dawn, I had expected to feel groggy the rest ofthe day. However, as we reached Baguio, we were all full of energy as we walked down from our buses.</p>
+                        <p class="text-gray-950 font-body text-lg">We find ourselves trying out strawberry taho in Strawberry farm, wandering in many souvenir shops. We explored through the Chinese Bell Church, climbing many steps to witness sacred buildings. We had even visited the Philippine Military Academy, chancing upon many historical statues and even retired military aircraft. Afterwards, we had also enjoyed our time at other sites such as the Mansion and Mines View Park, wearing ethnic attire and taking pictures with a St. Bernard.</p>
+                    </div>
+                </div>
+
+                <div id="day-7" class="w-[55%] h-fit px-5 py-10 flex gap-2 flex-col">
+                    <div class="flex flex-col gap-2 fade-in">
+                        <div class="flex justify-between items-center">
+                            <p class="text-gray-950 font-display text-2xl">Day 7</p>
+                            <div class="flex items-center justify-center gap-2">
+                                <p class="text-cyan-700 bg-cyan-200/30 border border-cyan-700 px-4 py-1 text-sm rounded-full text-left">Free Day</p>
+                                <p class="text-indigo-700 bg-indigo-200/30 border border-indigo-700 px-4 py-1 text-sm rounded-full text-left">Travel</p>
+                                <p class="text-purple-700 bg-purple-200/30 border border-purple-700 px-4 py-1 text-sm rounded-full text-left">Relax</p>
+                            </div>
+                        </div>
+                        <div class="w-full h-[2px] rounded-full bg-linear-to-r from-primary to-secondary"></div>
+                    </div>
+
+                    <div id="default-carousel" class="relative w-full py-2 fade-in" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-[300px] overflow-hidden rounded-lg md:h-[500px]">
+                            <!-- Item 1 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_7/day7_1.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_7/day7_2.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_7/day7_3.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 4 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/day_7/day7_4.png" class="object-cover size-full" alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
+                        </div>
+                        <!-- Slider controls -->
+                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+                    <div class="fade-in flex flex-col gap-3">
+                        <p class="font-display text-gray-950">Returning to DJM Dormitories, Metro Manila</p>
+                        <div class="w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+                        <p class="text-gray-950 font-body text-lg">Our last day at Baguio allowed me to take a breath. Unlike yesterday, where we walked until our legs hurt, it felt more like a slow day before our trip back to Metro Manila. Taking a short trip to the nearby store, it gave me the time to rest from the excitement these past 6 days have brought me.</p>
+                    </div>
+                </div>
+
+                <div id="end" class="w-[55%] h-fit px-5 py-10 flex gap-2 flex-col">
+                    <div class="flex flex-col gap-2 fade-in">
+                        <div class="flex justify-between items-center">
+                            <p class="text-gray-950 font-display text-2xl">Last Day</p>
+                            <div class="flex items-center justify-center gap-2">
+                                <p class="text-cyan-700 bg-cyan-200/30 border border-cyan-700 px-4 py-1 text-sm rounded-full text-left">Final Day</p>
+                                <p class="text-indigo-700 bg-indigo-200/30 border border-indigo-700 px-4 py-1 text-sm rounded-full text-left">Goodbye Manila</p>
+                                <p class="text-purple-700 bg-purple-200/30 border border-purple-700 px-4 py-1 text-sm rounded-full text-left">Back Home</p>
+                            </div>
+                        </div>
+                        <div class="w-full h-[2px] rounded-full bg-linear-to-r from-primary to-secondary"></div>
+                    </div>
+
+                    <div id="default-carousel" class="relative w-full py-2 fade-in" data-carousel="slide">
+                        <!-- Carousel wrapper -->
+                        <div class="relative h-[300px] overflow-hidden rounded-lg md:h-[500px]">
+                            <!-- Item 1 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/end/end0.JPEG" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/end/end1.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/end/end2.png" class="object-cover size-full" alt="...">
+                            </div>
+                            <!-- Item 4 -->
+                            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                <img src="photos/end/end3.jpg" class="object-cover size-full" alt="...">
+                            </div>
+                        </div>
+                        <!-- Slider indicators -->
+                        <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+                            <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
+                        </div>
+                        <!-- Slider controls -->
+                        <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+                                <span class="sr-only">Previous</span>
+                            </span>
+                        </button>
+                        <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary/30 dark:bg-gray-800/30 group-hover:bg-primary/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-primary dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                                <svg class="w-5 h-5 text-primary rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+                                <span class="sr-only">Next</span>
+                            </span>
+                        </button>
+                    </div>
+                    <div class="fade-in flex flex-col gap-3">
+                        <p class="font-display text-gray-950">Reflecting on this Journey...</p>
+                        <div class="w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+                        <p class="text-gray-950 font-body text-lg">As I pack my belongings and ready my bags for the trip back home, I think back to this past week and all the sites we went. The companies we went to, the historical sites we've explored, and as well as the people we've met on this tour.</p>
+                        <p class="text-gray-950 font-body text-lg">We saw how technology impacted the world, how professionals are able to reach where they stand now, how history and culture is shown in the locations we went to, and how experiencing and working in its actuality is nothing compared to what we've been taught. I took this last chance to remember the memories, the knowledge, and the bonds I've made on this trip.</p>
+                        <p class="text-gray-950 font-body text-lg">This tour did not only give me luggage with more weight than what I've came with, but also the lessons and insight of what we'll be seeing in our near futures. Each day of this past week only gave us more knowledge, and hopefully, another step in our IT careers.</p>
+                    </div>
+                </div>
+                    
+            </div>
+        </div>  
+    </div>
+
+    <div id="contact" class="w-full flex items-center justify-center flex-col gap-10 bg-gray-950 py-12 px-35">
+        <div class="w-full h-fit flex flex-col items-left gap-4">
+            <p class="fade-in text-white font-mono text-4xl">Contact Me</p>
+            <div class="fade-in w-20 h-[1px] bg-linear-to-r from-primary to-secondary"></div>
+            <div class="w-full flex items-center justify-between">
+                <div class="fade-in flex flex-col gap-4">
+                    <p class="text-white font-body text-lg">I'm Juliana Mikyla M. Escudero, a 4th Year BSIT Student in Western Mindanao State University.</p>
+                    <p class="text-white font-body text-lg">Always finding ways to connect and network with people in the field, feel free to reach out to me for any inquiries or collaborations. .</p>
+                </div>
+                <div class="w-[50%] flex items-center justify-center gap-4">
+                    <a href="mailto:mikylam.escudero@gmail.com" title="email">
+                        <div class="fade-in rounded-full size-10 bg-primary flex items-center justify-center">
+                            <iconify-icon icon="gridicons:mail" class="text-xl text-gray-950"></iconify-icon>
+                        </div>
+                    </a>
+
+                    <a href="https://www.facebook.com/mikylam.escudero" target="_blank" title="facebook">
+                        <div class="fade-in rounded-full size-10 bg-primary flex items-center justify-center">
+                            <iconify-icon icon="basil:facebook-solid" class="text-xl text-gray-950"></iconify-icon>
+                        </div>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/juliana-mikyla-escudero-3bab50299/?skipRedirect=true" target="_blank" title="linkedin">
+                        <div class="fade-in rounded-full size-10 bg-primary flex items-center justify-center">
+                            <iconify-icon icon="flowbite:linkedin-solid" class="text-xl text-gray-950"></iconify-icon>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/mikyla-e" target="_blank" title="github">
+                        <div class="fade-in rounded-full size-10 bg-primary flex items-center justify-center">
+                            <iconify-icon icon="mdi:github" class="text-xl text-gray-950"></iconify-icon>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+        </div>
+        <p class="text-white/40 font-body text-sm">2025 - 2026 | An Educational Tour Blog | Juliana Mikyla M. Escudero</p>
+    </div>
+    
+</body>
+<script>
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right').forEach(el => {
+        observer.observe(el);
+    });
+</script>
+</html>
